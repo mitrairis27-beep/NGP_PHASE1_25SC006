@@ -1,0 +1,104 @@
+1. TO PRINT OUR NAMES
+public class Main {
+    public static void main(String[]args){
+        System.out.println("Devamitra");
+    }
+}
+
+2. BY USING ESCAPE SEQUENCE
+public class Main {
+    public static void main(String[]args){
+        System.out.println("NGP \"CS\" batch");
+    }
+}
+
+3.UNIT DIGIT 
+a) using " integer "
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj = new Scanner(System.in);
+        int a = obj.nextInt();
+        System.out.print(a%10);
+    }
+} 
+
+b)using " float "
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        float a = sc.nextFloat();
+        System.out.print(a%10);
+    }
+}
+
+4.TO PRINT A CHARACTER 
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj = new Scanner(System.in);
+        char ch = obj.next().charAt(0);
+        System.out.print(ch);
+    }
+}
+
+5. BY USING CONDITIONAL STATEMENT, CHECK THE GIVEN NUMBER IS Equal or Not Equal.
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj = new Scanner(System.in);
+        int a = obj.nextInt();
+        if(a==0){
+            System.out.print("Equal");
+        }else{
+            System.out.print("Not Equal");
+        }
+    }
+}
+
+
+6. GREATEST OF 2 NUMBERS 
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj = new Scanner(System.in);
+        int a = obj.nextInt();
+        int b = obj.nextInt();
+        if(a>b){
+            System.out.print(a+" is greater");
+        }else{
+            System.out.print(b+" is greater");
+        }
+    }
+}
+
+
+7.CHECKING WHETHER A GIVEN NUMBER IS positive , negative or zero:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj = new Scanner(System.in);
+        int a = obj.nextInt();
+        if(a>0)
+            System.out.print("Positive");
+        else if(a<0)
+            System.out.print("Negative");
+        else
+            System.out.print("Zero");
+    }
+}
+
+8.CHECKING WHETHER THE NUMBER IS DIVISIBLE AND PRINTING ITS REMAINDER IF OCCURS 
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj = new Scanner(System.in);
+        int a = obj.nextInt();
+        if(a%3==0)
+            System.out.print("DIVISIBLE BY 3");
+        else
+            System.out.print("NOT DIVISIBLE BY 3 AND REMAINDER IS " +a%3);
+    }
+}
+
