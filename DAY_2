@@ -1,18 +1,18 @@
-1. TO PRINT OUR NAMES
+1. TO PRINT OUR NAMES:-
 public class Main {
     public static void main(String[]args){
         System.out.println("Devamitra");
     }
 }
 
-2. BY USING ESCAPE SEQUENCE
+2. BY USING ESCAPE SEQUENCE:-
 public class Main {
     public static void main(String[]args){
         System.out.println("NGP \"CS\" batch");
     }
 }
 
-3. IDENTIFYING THE UNIT DIGIT FOR A GIVEN NUMBER  
+3. IDENTIFYING THE UNIT DIGIT FOR A GIVEN NUMBER:- 
 a) using " integer "
 import java.util.*;
 class Main{
@@ -23,7 +23,7 @@ class Main{
     }
 } 
 
-b)using " float "
+b) using " float "
 import java.util.*;
 class Main{
     public static void main (String[] args) {
@@ -33,7 +33,7 @@ class Main{
     }
 }
 
-4.TO PRINT A CHARACTER 
+4.TO PRINT A CHARACTER:-
 import java.util.*;
 class Main{
     public static void main (String[] args) {
@@ -43,7 +43,7 @@ class Main{
     }
 }
 
-5. BY USING CONDITIONAL STATEMENT, CHECK THE GIVEN NUMBER IS Equal or Not Equal.
+5. BY USING CONDITIONAL STATEMENT, CHECK THE GIVEN NUMBER IS Equal or Not Equal:-
 import java.util.*;
 class Main{
     public static void main (String[] args) {
@@ -58,7 +58,7 @@ class Main{
 }
 
 
-6. GREATEST OF 2 NUMBERS 
+6. GREATEST OF 2 NUMBERS:-
 import java.util.*;
 class Main{
     public static void main (String[] args) {
@@ -74,7 +74,7 @@ class Main{
 }
 
 
-7.CHECKING WHETHER A GIVEN NUMBER IS positive , negative or zero:
+7.CHECKING WHETHER A GIVEN NUMBER IS positive , negative or zero:-
 import java.util.*;
 class Main{
     public static void main (String[] args) {
@@ -89,7 +89,7 @@ class Main{
     }
 }
 
-8.CHECKING WHETHER THE NUMBER IS DIVISIBLE AND PRINTING ITS REMAINDER IF OCCURS 
+8.CHECKING WHETHER THE NUMBER IS DIVISIBLE AND PRINTING ITS REMAINDER IF OCCURS:-
 import java.util.*;
 class Main{
     public static void main (String[] args) {
@@ -102,5 +102,49 @@ class Main{
     }
 }
 
-9.
+9.PRINTING HI,HELLO,HIHELLO! (BASED ON CONDITIONS):-
+---METHOD:1---
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj = new Scanner(System.in);
+        int a = obj.nextInt();
+        if(a%3==0 && a%5==0)
+            System.out.print("HiHello");
+        else if(a%3==0)
+            System.out.print("Hi");
+        else
+        System.out.print("Hello");
+    }
+} 
+
+---METHOD:2---
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj = new Scanner(System.in);
+        int a = obj.nextInt();
+        if(a%3==0)
+            System.out.print("Hi");
+        if(a%5==0)
+        System.out.print("Hello");
+    }
+}
+
+10. LEAP YEAR OR NOT LEAP YEAR(BASED ON CENTURY AND NON-CENTURY YEARS):-
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj = new Scanner(System.in);
+        int a = obj.nextInt();
+        if(a%400==0)
+            System.out.print("LEAP YEAR IN CENTURY YEAR");
+        if(a%4==0 && a%100!=0)
+        System.out.print("LEAP YEAR IN NON-CENTURY YEAR");
+        else
+        System.out.print("NOT A LEAP YEAR");
+    }
+}
+
+
 
