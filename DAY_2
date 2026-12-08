@@ -12,7 +12,7 @@ public class Main {
     }
 }
 
-3.UNIT DIGIT 
+3. IDENTIFYING THE UNIT DIGIT FOR A GIVEN NUMBER  
 a) using " integer "
 import java.util.*;
 class Main{
@@ -101,4 +101,6 @@ class Main{
             System.out.print("NOT DIVISIBLE BY 3 AND REMAINDER IS " +a%3);
     }
 }
+
+9.
 
