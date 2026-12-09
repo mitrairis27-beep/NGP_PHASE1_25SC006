@@ -1,1 +1,224 @@
+1. PRINTING TIME AS VALID OR INVALID:-
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int h = sc.nextInt();
+        int m = sc.nextInt();
+        int s = sc.nextInt();
+        if((h>=0 && h<=23)&&(m>=0 && m<=60)&&(s>=0 && s<=59))
+        System.out.print("VALID");
+        else
+        System.out.print("INVALID");
+    }
+}
 
+2. USING SWITCH STATEMENT , PRINTING DEPARTMENTS:-
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc= new Scanner(System.in);
+        int a = sc.nextInt();
+        switch(a)
+        {
+            case 1:
+            System.out.print("CSE");
+            break;
+            case 2:
+            System.out.print("EEE");
+            break;
+            case 3:
+            System.out.print("CSBS");
+            break;
+            case 4:
+            System.out.print("CS");
+            break;
+            case 5:
+            System.out.print("AIML");
+            break;
+        default:
+        System.out.print("INVALID");
+        }
+    }
+}
+
+3. USING INT AND CHAR - SWITCH CASE:-
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc= new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        char ch = sc.next().charAt(0);
+
+        switch(ch)
+        {
+            case ('+'):
+            System.out.print(a+b);
+            break;
+            case ('-'):
+            System.out.print(a-b);
+            break;
+            case ('*'):
+            System.out.print(a*b);
+            break;
+            case ('/'):
+            System.out.print(a/b);
+            break;
+        default:
+        System.out.print("INVALID");
+        }
+    }
+}
+
+4.GETTING INPUT FROM USER AND PRINT THE ITERATION USING FOR LOOP:-
+a)                                                 b)
+import java.util.*;                                import java.util.*;  
+class Main{                                        class Main{
+    public static void main (String[] args) {          public static void main (String[] args) {
+        Scanner sc= new Scanner(System.in);                Scanner sc= new Scanner(System.in);
+        int i = sc.nextInt();                              int a = sc.nextInt();
+        int a = sc.nextInt();                              int b = sc.nextInt();
+        for(;i<=a;i++){                                    for(int i=a;i<=b;i++){
+            System.out.print(i);                               System.out.print(i);
+        }                                                  }
+        }                                                  }
+    }                                                    }
+
+5. FACTORS OF A GIVEN NUMBER:-
+a)
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc= new Scanner(System.in);
+        int n = sc.nextInt();
+        for(int i=1;i<=n/2;i++){
+            if(n%i==0)
+            System.out.print(i+" ");
+        }
+        System.out.print(n);
+        }
+    }
+b)
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc= new Scanner(System.in);
+        int n = sc.nextInt();
+        for(int i=1;i<=n;i++){
+            if(n%i==0)
+            System.out.print(i+" ");
+        }
+        }
+    }
+
+6. FACTORIAL OF A GIVEN NUMBER:-
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc =new Scanner(System.in);
+        int n=sc.nextInt();
+        int fact = 1;
+        for(int i=1;i<=n;i++)
+        fact = fact*i;
+            System.out.print(fact);
+        }
+    }
+
+7.MULTIPLICATION TABLE :-
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n = sc.nextInt();//5
+        int t = sc.nextInt();//2
+        for(int i=1;i<=n;i++)
+            System.out.println(i+"*"+t+"="+i*t);
+        
+    }
+}
+
+8.MULTIPLICTION TABLE WITHOUT (*):-
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n = sc.nextInt();//5
+        int t = sc.nextInt();//2
+        int soln = 0;
+        for(int i=1;i<=n;i++)
+        {
+            soln+=t;
+        System.out.println(i+"*"+t+"="+soln);
+        }
+    }
+}
+
+9. COUNTING THE DIGIS FOR A GIVEN NUMBER:-
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n = sc.nextInt();//54321
+        int count = 0;
+        while(n!=0)
+        {
+            n=n/10;
+            count++;
+        }
+            System.out.print(count);
+    }
+}
+
+10. SUM OF DIGITS IN A GIVEN NUMBER:-
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();//54321
+        int sum = 0;
+        while (n > 0) {
+            int digit = n % 10;
+            sum = sum + digit;
+            n = n / 10;
+        }
+
+        System.out.println("Sum = " + sum);
+    }
+}
+
+11. REVERSE THE GIVEN NUMBER:-
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();//54321
+        int rev = 0;
+        while (n > 0) {
+            int digit = n % 10;
+            rev = rev*10 + digit;
+            n = n / 10;
+        }
+
+        System.out.println("Reverse = " + rev);
+    }
+}
+
+ 12. OCCURENCE OF A SPECIFIC NUMBER:-
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();//54321
+        int search = sc.nextInt();
+        int count = 0;
+        while (n > 0) {
+            int d = n % 10;
+            if (d==search) {
+                count++;
+            }
+            n=n/10;
+        }
+        System.out.println("Occurrence = " + count);
+    }
+}
