@@ -1,1 +1,63 @@
 1. SUM OF NATURAL NUMBERS AND FINDING THE MISSING NUMBER:-
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n = sc.nextInt();
+        int arr[]=new int[n-1];
+        int sum=0;
+        for(int i=0;i<n-1;i++)
+        {arr[i]=sc.nextInt();
+        sum+=arr[i];
+        }
+        int ans =n*(n+1)/2;
+        System.out.print("Missing Number is: "+(ans-sum));
+    }
+}
+
+LEETCODE PROBELMS:-
+1. MISSING NUMBER:-
+class Solution {
+    public int missingNumber(int[] nums) {
+        int n = nums.length;
+        int sum =0;
+        for(int i=0;i<n;i++){
+            sum+=nums[i];
+        }        
+        int ans = n*(n+1)/2;
+        return ans-sum;
+    }
+}
+2. SINGLE NUMBER:-
+class Solution {
+    public int singleNumber(int[] nums) {
+        int ans =0;
+        for(int i=0;i<nums.length;i++)
+        ans=ans^nums[i];
+        return ans;
+    }
+}
+3. RUNNING SUM OF ID ARRAY:-
+class Solution {
+    public int[] runningSum(int[] nums) {
+        for(int i=1;i<nums.length;i++)
+        nums[i]=nums[i-1]+nums[i];
+        return nums;
+    }
+}
+4. BEST TIME TO BUY AND SELL STOCK:-
+class Solution {
+    public int maxProfit(int[] prices) {
+        int p=0,mp=0,cp,i;
+        cp=Integer.MAX_VALUE;
+        for(i=0;i<prices.length;i++){
+        if(prices[i]<cp)
+        cp=prices[i];
+        else
+        p=prices[i]-cp;
+        if(p>mp)
+        mp=p;
+        }
+        return mp;
+    }
+}
