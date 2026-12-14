@@ -1,1 +1,249 @@
+1. TO GET INPUT FROM USER AND PRINTING USING STRING:-
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        System.out.print(s);
+    }
+}
+O/P = Welcome to Jumanji
+      Welcome to Jumanji
+
+2.TO COUNT THE LETTERS OF A STRING
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc= new Scanner(System.in);
+        String s = sc.nextLine();// Welcome to Jumanji
+        int count=0;
+        for(char ch:s.toCharArray())
+        count++;
+        System.out.print(count);
+    }
+}
+O/P = Welcome to Jumanji
+The no of words are : 18
+
+3.TO COUNT THE WORDS OF A STRING:-
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc= new Scanner(System.in);
+        String s = sc.nextLine();//Welcome to Jumanji
+        int words=0;
+        for(char ch:s.toCharArray()){
+            if(ch==' ')
+            words++;
+        }
+        System.out.print("The no of words are : "+ (words+1));
+    }
+}
+O/P = Welcome to Jumanji
+The no of words are : 3
+
+4. USING " TRIM " :-
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc= new Scanner(System.in);
+        String s = sc.nextLine().trim();//Welcome to Jumanji
+        int words=0;
+        for(char ch:s.toCharArray()){
+            if(ch==' ')
+            words++;
+        }
+        System.out.print("The no of words are : "+ (words+1));
+    }
+}
+O/P = _Welcome to Jumanji
+The no of words are : 3
+
+5. TO COUNT THE VOWELS:-
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc= new Scanner(System.in);
+        String s = sc.nextLine();
+        int vowels=0;
+        for(char ch:s.toCharArray()){
+            if(ch=='a'||ch=='e'||ch=='i'||ch=='o'||ch=='u')
+            vowels++;
+        }
+        System.out.print("The no of vowels in the sentence is : "+ (vowels));
+    }
+}
+
+ O/P = There is an apple
+       The no of vowels in the sentence is : 6 
+
+6. TOGGLE STRING:-
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc= new Scanner(System.in);
+        String s = sc.nextLine();//Welcome to Jumanji
+        for(char ch:s.toCharArray())
+        {
+            if(ch>='A' && ch<='Z')
+        System.out.print((char)(ch+32));
+        else if(ch>='a' && ch<='z')
+        System.out.print((char)(ch-32));
+        else
+        System.out.print(ch);
+        }
+    }
+}
+O/P = DEVAmitra
+      devaMITRA
+
+7. REVERSE THE STRING:-
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc= new Scanner(System.in);
+        String s = sc.nextLine();//JERRY
+        String rev=" ";
+        for(char ch:s.toCharArray())
+        {
+            rev=(ch+rev);
+        }
+        System.out.print(rev);
+    }
+}
+O/P = YRREJ
+      JERRY
+
+8. UNIQUE CHARACTERS IN A STRING:-
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc= new Scanner(System.in);
+        String s = sc.nextLine();//JERRY
+        int arr[]=new int[256];
+        for(char ch:s.toCharArray())
+        {
+            arr[ch]++;
+        }
+        for(int i=0;i<256;i++)
+        {
+            if(arr[i]==1){
+                System.out.print((char)(i));
+            }
+        }
+    }
+}
+O/P = WATERMELON
+      ALMNORTW
+
+9. FREQUENCY OF A CHARACTERS:-
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc= new Scanner(System.in);
+        String s = sc.nextLine();//JERRY
+        int arr[]=new int[256];
+        for(char ch:s.toCharArray())
+        {
+            arr[ch]++;
+        }
+        for(int i=0;i<256;i++)
+        {
+            if(arr[i]>0)
+            System.out.println((char)(i)+" = "+arr[i]);
+        }
+    }
+}
+o/p = MOTO
+      M = 1 
+      O = 2
+      T = 1
+
+10. STRING IS PALINDROME  OR NOT A PALINDROME :-
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc= new Scanner(System.in);
+        String s = sc.nextLine();//JERRY
+        String rev = "";
+        for(char ch:s.toCharArray())
+        {
+            rev=ch+rev;
+        }
+        if(s.equals(rev))
+        System.out.print("String is a Palindrome");
+        else
+        System.out.print("String is not a Palindrome");
+        }
+    }
+O/P = OPPO
+      String is a Palindrome
+
+11. NO OF STEPS TO REDUCE A NO TO ZERO:-
+class Solution {
+    public int numberOfSteps(int num) {
+        int count =0;
+       while(num!=0){
+            if(num%2==0){
+                num=num/2;
+            }
+            else
+            {
+                num=num-1;
+            }
+            count++;
+        }
+        return count;
+    }
+}
+
+12. POWER OF 2:-
+class Solution {
+    public boolean isPowerOfTwo(int n) {
+        int x;
+        if(n<1)
+        return false;
+        while(n%2==0)
+        {
+        n=n/2;
+        }
+        if(n==1)
+        {
+            return true;
+        }else{
+            return false;
+        }
+    }
+}
+
+13. APPEND:-
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj= new Scanner(System.in);
+        String s1 = obj.nextLine();
+        String s2 = obj.nextLine();
+        StringBuilder obj1 = new StringBuilder(s1);
+        obj1.append(s2);
+        System.out.print(obj1);
+        }
+    }
+
+
+
+14. DELETING:-
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj= new Scanner(System.in);
+        String s = obj.nextLine();
+        int start = obj.nextInt();
+        int end = obj.nextInt();
+        StringBuilder obj1 = new StringBuilder(s);
+        obj1.delete(start,end);
+        System.out.print(obj1);
+        }
+    }
+
+15. DELETECHAR:-
 
