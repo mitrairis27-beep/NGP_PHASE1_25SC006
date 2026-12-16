@@ -1,1 +1,108 @@
+1. USING DEFAULT CONSTRUCTOR:-
+import java.util.*;
+class Main{
+        int rollno;
+        String name;
+        Main(int r,String n)
+        {
+            this.rollno=r;
+            this.name=n;
+            System.out.print(rollno+" "+name);
+        }
+    public static void main (String[] args) {
+        Scanner obj = new Scanner(System.in);
+        int r = obj.nextInt();
+        String n = obj.nextLine();
+        Main obj1 = new Main(r,n);
+    }
+}
+
+
+2.PARAMETERIZED CONSTRUCTOR
+import java.util.*;
+class Main{
+    int rollno;
+    String name;
+    Main(int r,String n)
+    {
+        this.rollno=r;
+        this.name=n;
+        System.out.print(rollno+" "+name);
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int r=sc.nextInt();
+        String n=sc.nextLine();
+        Main obj=new Main(r,n);
+    }
+}
+
+3.COPY CONSTRUCTOR 
+import java.util.*;
+class Main{
+    int rollno;
+    String name;
+    Main(int r,String n)
+    {
+        this.rollno=r;
+        this.name=n;
+    }
+    Main(Main obj1)
+    {
+        obj1.rollno=28;
+        obj1.name="darshini";
+    }
+    void display()
+    {
+        System.out.print(rollno+" "+name);
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int r=sc.nextInt();
+        String n=sc.nextLine();
+        Main obj1=new Main(r,n);
+        Main obj2=new Main(obj1);
+        obj1.display();
+    }
+}
+
+4.Calculate Area of Rectangle
+Question: Initialize length and breadth using a constructor and calculate the area.
+import java.util.*;
+class Main{
+    int length;
+    int breadth;
+    Main(int l,int b)
+    {
+        this.length=l;
+        this.breadth=b;
+        System.out.print("Area = "+(l*b));
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int l=sc.nextInt();
+        int b=sc.nextInt();
+        Main obj=new Main(l,b);
+    }
+}
+
+5. SIMPLE INTEREST:-
+import java.util.*;
+class Main{
+    int p,n,r;
+    Main(int p,int n,int r)
+    {
+        this.p=p;
+        this.n=n;
+        this.r=r;
+        System.out.print("SI = "+((p*n*r)/100));
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int p=sc.nextInt();
+        int n=sc.nextInt();
+        int r=sc.nextInt();
+        Main obj=new Main(p,n,r);
+    }
+}
 
