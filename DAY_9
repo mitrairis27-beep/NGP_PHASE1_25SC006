@@ -123,3 +123,52 @@ class Main{
     }
 }
 
+7. PERFECTB SQUARE NUMBER:-
+import java.util.*;
+class Main{
+    void ps()
+    {
+        Scanner obj = new Scanner(System.in);
+        int n = obj.nextInt();
+        int x = 0;
+        for( int i=1;i<n/2;i++)
+        {
+            if(i*i==n)
+            {
+                x=1;
+                System.out.print("PERFECT SQUARE NUMBER");
+                break;
+            }
+        }
+    }
+        public static void main (String[] args) {
+            Main obj2=new Main();
+            obj2.ps();
+            
+        }
+}
+
+8. PERFECT CUBE NUMBER:-
+import java.util.*;
+class Main{
+    void ps()
+    {
+        Scanner obj = new Scanner(System.in);
+        int n = obj.nextInt();
+        int x = 0;
+        for( int i=1;i<=n;i++)
+        {
+            if(i*i*i==n)
+            {
+                x=1;
+                System.out.print("PERFECT CUBE NUMBER");
+                break;
+            }
+        }
+    }
+        public static void main (String[] args) {
+            Main obj2=new Main();
+            obj2.ps();
+            
+        }
+}
