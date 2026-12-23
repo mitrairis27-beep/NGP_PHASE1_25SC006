@@ -1,0 +1,212 @@
+1. SINGLE INHERITANCE:-
+class Grandfather{
+    void gen1(){
+        System.out.println("Silver");
+    }
+}
+class Father extends Grandfather{
+    void gen2(){
+        System.out.println("Gold");
+    }
+}
+class Main{
+    public static void main(String[]args){
+        Father f=new Father(); //both Father and Grandfather class can be accessed
+        Grandfather g= new Grandfather(); //only Grandfather class can be accessed
+        g.gen1();
+        f.gen1();
+        f.gen2();
+    }
+}
+
+2. MULTILEVEL INHERITANCE:-
+class Grandfather{
+    void gen1(){
+        System.out.println("Silver");
+    }
+}
+class Father extends Grandfather{
+    void gen2(){
+        System.out.println("Gold");
+    }
+}
+class son extends Father{
+    void gen3(){
+        System.out.println("Diamond");
+    }
+}
+class Main{
+    public static void main(String[]args){
+        son s=new son(); // all three class can be accessed
+        Father f=new Father(); //Father and Grandfather class can be accessed
+        Grandfather g= new Grandfather(); //only Grandfather class can be accessed
+        s.gen1();
+        s.gen2();
+        s.gen3();
+    }
+}
+
+3. HIERARCHICAL INHERITANCE:-
+class Father{
+    void gen1(){
+        System.out.println("Silver");
+    }
+}
+class Daughter extends Father{
+    void gen2(){
+        System.out.println("Gold");
+    }
+}
+class Son extends Father{
+    void gen3(){
+        System.out.println("Diamond");
+    }
+}
+class Main{
+    public static void main(String[]args){
+        System.out.println("---Son Properties---");
+        Son s=new Son();
+        s.gen1();
+        s.gen3();
+        System.out.println("---Daughter Properties---");
+        Daughter d=new Daughter();
+        d.gen1();
+        d.gen2();
+        System.out.println("---Father Properties---");
+        Father f=new Father();
+        f.gen1();
+    }
+}
+
+4. HYBRID INHERITANCE:-
+class Grandfather{
+    void gen1(){
+        System.out.println("Silver");
+    }
+}
+class Father extends Grandfather{
+    void gen2(){
+        System.out.println("Gold");
+    }
+}
+class Son extends Father{
+    void gen3(){
+        System.out.println("Diamond");
+    }
+}
+class Mother extends Father{
+    void gen4(){
+        System.out.println("Platinum");
+    }
+}
+class Main{
+    public static void main(String[]args){
+        System.out.println("---Son Properties---"); //Son,Father,Grandfather class can be accessed
+        Son s=new Son();
+        s.gen1();
+        s.gen2();
+        s.gen3();
+        System.out.println("---Father Properties---"); //Father and son class can be accessed
+        Father f=new Father();
+        f.gen1();
+        f.gen2();
+        System.out.println("---Grandfather Properties---"); //only Grandfather can be accessed
+        Grandfather g=new Grandfather();
+        g.gen1();
+        System.out.println("---Mother Properties---"); //Father,Mother can be accessed since Father is a subclass of Grandfather  
+        Mother m=new Mother();                           Mother can access Grandfather aswell
+        m.gen4();
+        m.gen2();
+        m.gen1();
+    }
+}
+
+FINAL KEYWORD
+4. FINAL CLASS
+final class Grandfather{                                             OUTPUT:  Main.java:6: error: cannot inherit from final Grandfather
+class Father extends Grandfather{                                             1 error
+    void gen1(){
+        System.out.println("Silver");
+    }
+}
+class Father extends Grandfather{
+    void gen2(){
+        System.out.println("Gold");
+    }
+}
+class Main{
+    public static void main(String[]args){
+        System.out.println("---Father Properties---");
+        Father f=new Father();
+        f.gen1();
+        f.gen2();
+        System.out.println("---Grandfather Properties---");
+        Grandfather g=new Grandfather();
+        g.gen1();
+    }
+}
+
+5. FINAL VARIABLE:-
+class Main{
+    public static void main(String[]args){                           OUTPUT: Main.java:4: error: cannot assign a value to final variable a                                                                        a+=20;                                                                                                             1 error
+      final int a=10;                                                        a+=20;
+      a+=20;                                                                 Error
+      System.out.println(a);
+    }
+}
+
+6. FINAL METHOD:-
+class Grandfather{                                            
+   final void display(){
+        System.out.println("Silver");                                OUTPUT: Main.java:7: error: display() in Father cannot override display() in Grandfather
+                                                                             void display(){
+                                                                             ^
+                                                                             overridden method is final
+    }                                                                      
+}                                                                          
+class Father extends Grandfather{                                          
+    void display(){
+        System.out.println("Gold");
+    }
+}
+class Main{
+    public static void main(String[]args){
+        System.out.println("---Father Properties---");
+        Father f=new Father();
+        f.display();
+        
+    }
+}
+
+7. SUPER CLASS:-
+class A{
+    int a=10;
+    A()
+    {
+        System.out.println("SUPER CLASS COMSTRUCTOR");
+    }
+    void display()
+    {
+        System.out.println("super class");
+    }
+}
+class B extends A{
+    int a=15;
+    B()
+    {
+        super();
+        System.out.println("SUB CLASS CONSTRUCTOR");
+    }
+    void display()
+    {
+        super.display();
+        System.out.println("sub class display method");
+        System.out.println("superclass variable:"+super.a);
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        B obj=new B();
+        obj.display();
+    }
+}
