@@ -1,0 +1,175 @@
+DIFFERENT NUMBER OF PARAMETERS:-
+import java.util.*;
+class Main{
+    void add(int a,int b){
+        System.out.println(a+b);
+    }
+    void add(int a,int b,int c){
+        System.out.println(a+b+c);
+    }
+    public static void main(String[]args){
+        Scanner sc= new Scanner(System.in);
+        int a=sc.nextInt();
+        int b=sc.nextInt();
+        int c=sc.nextInt();
+        Main m=new Main();
+        m.add(a,b);
+        m.add(a,b,c);
+        
+    }  
+}
+
+DIFFERENT TYPES OF PARAMETERS:-
+import java.util.*;
+class Main{
+    void add(int a,float b){
+        System.out.println(a+b);
+    }
+    void add(double c,char d){
+        System.out.println(c+d);
+    }
+    public static void main(String[]args){
+        Scanner sc= new Scanner(System.in);
+        int a=sc.nextInt();
+        float b=sc.nextFloat();
+        double c=sc.nextDouble();
+        char d=sc.next().charAt(0);
+        Main m=new Main();
+        m.add(a,b);
+        m.add(c,d);
+        
+    }  
+}
+
+DIFFERENT ORDER OF PARAMETER:-
+import java.util.*;
+class Main{
+    void add(int a,char b){
+        System.out.println(a+b);
+    }
+    void add(char b,int a){
+        System.out.println(a+b);
+    }
+    public static void main(String[]args){
+        Scanner sc= new Scanner(System.in);
+        int a=sc.nextInt();
+        char b=sc.next().charAt(0);
+        Main m=new Main();
+        m.add(a,b);
+        m.add(a,b);
+        
+    }  
+}
+
+METHOD OVERLOADING:-
+class payment{
+    void pay(){
+        System.out.println("payment should be processed by bank");
+    }
+}
+class Gpay extends payment{
+    void pay(){
+        System.out.println("pin is required");
+    }
+}
+class Creditcard extends payment{
+    void pay(){
+        System.out.println("number and expiry date is required");
+    }
+}
+class Main{
+    public static void main(String[]args){
+        Creditcard c=new Creditcard();
+        c.pay();
+        Gpay g=new Gpay();
+        g.pay();
+        
+    }
+}
+
+QUESTION: A software development company is developing a Shape Area Calculation System for an educational application. 
+The application should calculate the area of different geometric shapes, including Circle, Rectangle, and Triangle.
+
+To ensure code reusability and achieve runtime polymorphism, 
+the company decides to implement the application using Java Object-Oriented Programming concepts.
+
+Develop a Java program by fulfilling the following requirements:
+
+1. Create a parent class named Shape with a constructor to initialize the application and a method named calculateArea().
+
+2. Create three child classes named Circle, Rectangle, and Triangle that inherit the Shape class.
+
+3. Implement method overriding by overriding the calculateArea() method 
+   in all three child classes using their respective area formulas.
+
+4. Use parameterized constructors in the child classes to initialize the dimensions of each shape.
+
+5. Get the required dimensions (radius, length, breadth, base, and height) from the user using the Scanner class.
+
+6. Create objects for all three child classes and pass the user-entered values through their constructors.
+
+7. Invoke the overridden calculateArea() method using the respective objects to calculate and display the area of each shape.
+
+METHOD OVERLOADING:-
+PROGRAM:
+import java.util.*;
+class shape{
+    void shape(){
+        System.out.println("shape area calculation");
+    }
+    void calculatearea(){
+        System.out.println("area calcultion");
+    }
+}
+class circle extends shape{
+    double r;
+    circle(double r){
+        this.r=r;
+    }
+    void calculatearea(){
+        System.out.println("area of circle: "+(3.14*r*r));
+    }
+}
+class triangle extends shape{
+    double b;
+    double h;
+    triangle(double b, double h){
+        this.b=b;
+        this.h=h;
+    }
+    void calculatearea(){
+        System.out.println("area of a triangle: "+(0.5*b*h));
+    }
+}
+class rectangle extends shape{
+    double l;
+    double br;
+    rectangle(double l,double br){
+        this.l=l;
+        this.br=br;
+    }
+    void calculatearea(){
+        System.out.println("area of a rectangle: "+(l*br));
+    }
+}
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("enter the radius of circle: ");
+        double r = sc.nextDouble();
+        System.out.print("enter the length of rectangle: ");
+        double l = sc.nextDouble();
+        System.out.print("enter the breadth of rectangle: ");
+        double br = sc.nextDouble();
+        System.out.print("enter the breadth of triangle: ");
+        double b = sc.nextDouble();
+        System.out.print("enter the height of triangle: ");
+        double h= sc.nextDouble();
+        circle c = new circle(r);
+        rectangle rec = new rectangle(l, br);
+        triangle t = new triangle(b, h);
+        c.calculatearea();
+        rec.calculatearea();
+        t.calculatearea();
+    }
+}
