@@ -13,6 +13,7 @@ class Main{
     }
 }
 
+2.
 import java.util.*;
 class Main{
     public static void main (String[] args) {
@@ -27,6 +28,7 @@ class Main{
     }
 }
 
+3.
 import java.util.*;
 class Main{
     public static void main (String[] args) {
@@ -41,6 +43,7 @@ class Main{
     }
 }
 
+4.
 import java.util.*;
 class Main{
     public static void main (String[] args) {
@@ -59,6 +62,7 @@ class Main{
     }
 }
 
+5.
 import java.util.*;
 class Main{
     public static void main (String[] args) {
@@ -77,6 +81,7 @@ class Main{
     }
 }
 
+6.
 import java.util.*;
 class Main{
     public static void main (String[] args) {
@@ -96,6 +101,7 @@ class Main{
     }
 }
 
+7.
 import java.util.*;
 class Main{
     public static void main (String[] args) {
@@ -119,6 +125,7 @@ class Main{
     }
 }
 
+8.
 import java.util.*;
 class Main{
     public static void main (String[] args) {
