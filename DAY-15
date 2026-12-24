@@ -65,9 +65,7 @@ class Main
         for(int i=0;i<n;i++)
             System.out.print(arr[i]+" ");
     }
-}
-
-
+}                                                                I/P = 5 | 55 44 33 22 11   O/P = 11 22 33 44 55
 4. MAX CONSECUTIVE ONES:-
 class Solution {
     public int findMaxConsecutiveOnes(int[] nums) {
@@ -85,4 +83,54 @@ class Solution {
     }
 }
 
-5. 
+5. MAXIMUM CONSECUTIVE ZEROS :-
+import java.util.*;
+class Main
+{
+    static int mcz(int arr[],int n,int m, int fm)
+    {
+        if(n==arr.length)
+        return fm;
+        if(arr[n]==0)
+        {
+            m++;
+            if(m>fm)
+            fm=m;
+        }
+        else
+        m=0;
+        return mcz(arr,n+1,m,fm);
+    }
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n = sc.nextInt();
+        int arr[]=new int[n];
+        for(int i=0;i<n;i++)
+        arr[i]=sc.nextInt();
+        int res = mcz(arr,0,0,0);
+        System.out.print(res);
+    }
+}                                                                I/P = 5 | 0 1 0 0 1   O/P = 2
+
+6.REVERSE THE STRING USING RECURSION :-
+import java.util.*;
+class Main
+{
+    static void reverse(char[] arr,int s, int e){
+        if(s>=e)
+        return;
+        char temp = arr[s];
+        arr[s]=arr[e];
+        arr[e]=temp;
+        reverse(arr,s+1,e-1);
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String n =  sc.nextLine();
+        char arr[]=n.toCharArray();
+        int e = arr.length-1;
+        reverse(arr,0,e);
+        System.out.print(new String(arr));
+    }
+}                                                                I/P = PUC   O/P = CUP
+
