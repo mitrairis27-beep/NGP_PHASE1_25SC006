@@ -134,3 +134,65 @@ class Main
     }
 }                                                                I/P = PUC   O/P = CUP
 
+TEST QUESTIONS:-
+1. SUM OF ELEMENTS IN AN ARRAY
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int arr[]=new int[n];
+        int sum = 0;
+        for(int i=0;i<n;i++)
+        {
+            arr[i]=sc.nextInt();
+            sum=sum+arr[i];
+        }
+        System.out.println(sum);
+        sc.close();
+    }
+}                                                               I/P = 5 10 15 20  O/P = 50
+
+
+2. PRINTING THE WORDS OF THE LETTER IN NEW LINE :-
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        int w = s.length();
+        for(int i=0;i<w;i++)
+        {
+        char ch = s.charAt(i);
+        System.out.println(ch);
+        sc.close();
+    }
+}
+}                                                               I/P = CODEY  O/P = C
+                                                                                   O
+                                                                                   D
+                                                                                   E
+                                                                                   Y
+                                                                                   
+
+ 3. PRINTING THE LARGEST NUMBER :-
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int arr[]=new int[n];
+        for(int i=0;i<n;i++)
+        {
+            arr[i]=sc.nextInt();
+        }
+        int temp=arr[0];
+        for(int i=1;i<n;i++)
+        {
+            if(temp<arr[i])
+            temp=arr[i];
+        }
+        System.out.println(temp+"");
+        sc.close();
+    }
+}                                                               I/P = 5 10 15 20 52  O/P = 52
