@@ -144,7 +144,7 @@ class Solution {
     }
 }                                                         INPUT:n=16  OUTPUT: true
 
-10. PROGRAM TO PRINT pPOWER OF THE BASE FOR THE GIVEN NUMBER:-
+10. PROGRAM TO PRINT POWER OF THE BASE FOR THE GIVEN NUMBER:-
 import java.util.*;
 class Main{
     static int power(int x , int n)// 2 1
