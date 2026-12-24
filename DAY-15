@@ -42,5 +42,47 @@ class Main
 }                                                                         I/P = 6 | 2 5 14 6 45 52    O/P = The maximum element in the given array is 52
 
 3. REVERSE THE ARRAY BY USING RECURSION:-
+import java.util.*;
+class Main
+{
+    static int rev(int arr[],int s,int e)
+    {
+        if(s>=e)
+            return 0;
+        int temp = arr[s];
+        arr[s] = arr[e];
+        arr[e] = temp;
+        return rev(arr,s+1,e-1);
+    }
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n = sc.nextInt();
+        int arr[]=new int[n];
+        for(int i=0;i<n;i++)
+            arr[i]=sc.nextInt();
+        int s=0,e=n-1;
+        rev(arr,s,e);
+        for(int i=0;i<n;i++)
+            System.out.print(arr[i]+" ");
+    }
+}
 
 
+4. MAX CONSECUTIVE ONES:-
+class Solution {
+    public int findMaxConsecutiveOnes(int[] nums) {
+        int m=0,fm=0,i;
+        for(i=0;i<nums.length;i++)
+        {
+            if(nums[i]==1)
+            m++;
+            else
+            m=0;
+            if(m>fm)
+            fm=m;
+        }
+        return fm;
+    }
+}
+
+5. 
