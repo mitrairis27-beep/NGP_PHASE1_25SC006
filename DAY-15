@@ -1,1 +1,46 @@
+1. SUM OF THE GIVEN ARRAY USING RECURSIONS:-
+import java.util.*;
+class Main
+{
+    static int sum(int arr[],int n)
+    {
+        if(n==0)
+        return 0;
+        return arr[n-1]+sum(arr,n-1);
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n = sc.nextInt();
+        int arr[]=new int[n];
+        for(int i=0;i<n;i++)
+            arr[i]=sc.nextInt();
+            System.out.print("The sum of the given array is "+sum(arr,n));
+    }
+}                                                                         I/P = 3 | 200 250 50    O/P = The sum of the given array is 500 
+
+2. IDENTIFY THE MAXIMUM ELEMENT IN THE GIVEN ARRAY :-
+import java.util.*;
+class Main
+{
+    static int max(int arr[],int n)
+    {
+        if(n==1)
+        return arr[0];
+        int result = max(arr,n-1);
+        if(arr[n-1]>result)
+        return arr[n-1];
+        return result;
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n = sc.nextInt();
+        int arr[]=new int[n];
+        for(int i=0;i<n;i++)
+            arr[i]=sc.nextInt();
+            System.out.print("The maximum element in the given array is "+max(arr,n));
+    }
+}                                                                         I/P = 6 | 2 5 14 6 45 52    O/P = The maximum element in the given array is 52
+
+3. REVERSE THE ARRAY BY USING RECURSION:-
+
 
