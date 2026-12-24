@@ -1,0 +1,164 @@
+RECURSIONS :-
+
+1. PROGRAM TO PRINT 1 2 3 :-
+class Main
+{
+    static void display(int n)
+    {
+        if(n>0)
+        {
+            display(n-1);
+            System.out.print(n+" ");
+        }
+    }
+    public static void main (String[] args) {
+        int n=3;
+        display(n);
+    }
+}                                                            OUTPUT: 1 2 3
+
+2. PROGRAM TO PRINT 3 2 1 :-
+class Main
+{
+    static void display(int n)
+    {
+        if(n>0)
+        {
+            System.out.print(n+" ");
+            display(n-1);
+        }
+    }
+    public static void main (String[] args) {
+        int n=3;
+        display(n);
+    }
+}                                                            OUTPUT: 3 2 1
+
+3. PROGRAM TO PRINT SUM OF  N NATURAL NUMBERS:-
+import java.util.*;
+class Main
+{
+    static int sum(int n)
+    {
+        if(n==0)
+        return 0;
+        int res = sum(n-1);
+        return n+res;
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n=sc.nextInt();
+        int ans=sum(n);
+        System.out.print("Sum of N Natural numbers "+ans);
+    }
+}                                                           INPUT:5  OUTPUT:15
+
+4. PROGRAM TO PRINT FACTORIAL USING RECURSION:-
+import java.util.*;
+class Main
+{
+    static int fact(int n)
+    {
+        if(n==0||n==1)
+        return 1;
+        return n*fact(n-1);
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n=sc.nextInt();
+        int ans=fact(n);
+        System.out.print("Factorial Number: " + ans);
+    }
+}                                                           INPUT:5  OUTPUT:120
+
+
+5. PROGRAM TO PRINT FIBONACCI SERIES:-
+import java.util.*;
+class Main
+{
+    static int fibo(int n)
+    {
+        if(n==0||n==1)
+        return n;
+        return fibo(n-1)+fibo(n-2);
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n=sc.nextInt();
+        int ans=fibo(n);
+        System.out.print("Fibonacci series is : " + ans);
+    }
+}                                                          INPUT:8   OUTPUT:21
+
+
+6. PROGRAM TO PRINT THE MULTIPLY OF THW GIVEN NUMBER:-
+import java.util.*;
+class Main
+{
+    static int pd(int n)
+    {
+        if(n==0)
+        return 1;
+        int res = pd(n/10);
+        return res*(n%10);
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n=sc.nextInt();
+        int ans=pd(n);
+        System.out.print(ans);
+    }
+}                                                          INPUT:456   OUTPUT:120
+
+7. POWER OF 2:-
+class Solution {
+    public boolean isPowerOfTwo(int n) {
+       if(n==1)
+       return true;
+       if(n<=0||n%2!=0)
+       return false;
+       return isPowerOfTwo(n/2);
+    }
+}                                                         INPUT:n=27  OUTPUT: true
+
+8. POWER OF 3 :-
+class Solution {
+    public boolean isPowerOfThree(int n) {
+        if(n==1)
+        return true;
+        if(n<=0||n%3!=0)
+        return false;
+        return isPowerOfThree(n/3);
+    }
+}                                                         INPUT:n=1  OUTPUT: true
+
+9.POWER OF 4 :-
+
+class Solution {
+    public boolean isPowerOfThree(int n) {
+        if(n==1)
+        return true;
+        if(n<=0||n%4!=0)
+        return false;
+        return isPowerOfThree(n/4);
+    }
+}                                                         INPUT:n=16  OUTPUT: true
+
+10. PROGRAM TO PRINT pPOWER OF THE BASE FOR THE GIVEN NUMBER:-
+import java.util.*;
+class Main{
+    static int power(int x , int n)// 2 1
+    {
+        if(n==0)
+        return 1;
+        return x*power(x,n-1);
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int base = sc.nextInt();
+        int pow = sc.nextInt();
+        System.out.print(power(base,pow));
+    }
+}                                                         INPUT:n=2 3  OUTPUT: 8
+
+11. COUNT THE NUMBER OF DIGITS USING RECURSION:-
