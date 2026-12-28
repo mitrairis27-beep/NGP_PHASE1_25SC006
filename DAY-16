@@ -1,1 +1,677 @@
+PROGRAM TO PRINT THE VALUES TO BE ENTERED TILL WE ENTERED -1 :-
+import java.util.*;
+class Node
+{
+    int data;
+    Node next;
+    Node(int d)
+    {
+        this.data=d;
+        this.next=null;
+    }
+}
+class Main {
+    Node head,tail;
+    void insert(int d)
+    {
+        Node n = new Node(d);
+        if(head==null)
+        {
+            head=n;
+            tail=n;
+        }
+        else
+        {
+            tail.next=n;
+            tail=n;
+        }
+    }
+    void display()
+    {
+        if(head==null)
+        {
+            System.out.print("LinkedList is Empty");
+            return;
+        }
+        else
+        {
+            Node tail=head;
+            while(tail!=null)
+            {
+                System.out.print(tail.data+" ");
+                tail=tail.next;
+            }
+        }
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int d = sc.nextInt();
+        Main m = new  Main();
+        while(d!=-1)
+        {
+            m.insert(d);
+            d=sc.nextInt();
+        }
+        m.display();
+    }
+}                                     I/P= 11 22 33 -1   O/P = 11 22 33
+
+2. SUM OF NODES :-
+import java.util.*;
+class Node
+{
+    int data;
+    Node next;
+    Node(int d)
+    {
+        this.data=d;
+        this.next=null;
+    }
+}
+class Main {
+    Node head,tail;
+    void insert(int d)
+    {
+        Node n = new Node(d);
+        if(head==null)
+        {
+            head=n;
+            tail=n;
+        }
+        else
+        {
+            tail.next=n;
+            tail=n;
+        }
+    }
+    void sumofnodes()
+    {
+        int sum = 0;
+        if(head==null)
+        {
+            System.out.print("LinkedList is Empty");
+            return;
+        }
+        else
+        {
+            Node tail=head;
+            while(tail!=null)
+            {
+                sum = sum+tail.data;
+                tail=tail.next;
+            }
+        }
+        System.out.print(sum);
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int d = sc.nextInt();
+        Main m = new  Main();
+        while(d!=-1)
+        {
+            m.insert(d);
+            d=sc.nextInt();
+        }
+        m.sumofnodes();
+    }
+}                                     I/P= 11 22 33 -1   O/P = 66
+
+3. PROGRAM TO CHECK EVEN AND ODD COUNT IN THE GIVEN NUMBERS:-
+import java.util.*;
+class Node
+{
+    int data;
+    Node next;
+    Node(int d)
+    {
+        this.data=d;
+        this.next=null;
+    }
+}
+class Main {
+    Node head,tail;
+    void insert(int d)
+    {
+        Node n = new Node(d);
+        if(head==null)
+        {
+            head=n;
+            tail=n;
+        }
+        else
+        {
+            tail.next=n;
+            tail=n;
+        }
+    }
+    void sofevenodd()
+    {
+        int even = 0 , odd =0;
+        if(head==null)
+        {
+            System.out.print("LinkedList is Empty");
+            return;
+        }
+        else
+        {
+            Node tail=head;
+            while(tail!=null)
+            {
+                if(tail.data%2==0){
+                    even++;
+                }
+                else{
+                    odd++;
+                }
+                tail=tail.next;
+            }
+        }
+        System.out.println("Even data's are : "+even);
+        System.out.println("Odd data's are : " +odd);
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int d = sc.nextInt();
+        Main m = new  Main();
+        while(d!=-1)
+        {
+            m.insert(d);
+            d=sc.nextInt();
+        }
+        m.sofevenodd();
+    }
+}                                     I/P= 1 2 3 4 5 6 -1   O/P = Even data's are : 3 
+                                                                  Odd data's are : 3
+
+4. PROGRAM TO PRINT THE MAXIMUM ELEMENT IN THE LINKED LIST :-
+import java.util.*;
+class Node
+{
+    int data;
+    Node next;
+    Node(int d)
+    {
+        this.data=d;
+        this.next=null;
+    }
+}
+class Main {
+    Node head,tail;
+    void insert(int d)
+    {
+        Node n = new Node(d);
+        if(head==null)
+        {
+            head=n;
+            tail=n;
+        }
+        else
+        {
+            tail.next=n;
+            tail=n;
+        }
+    }
+    void max()
+    {
+        int maximum=Integer.MIN_VALUE;
+        if(head==null)
+        {
+            System.out.print("LinkedList is Empty");
+            return;
+        }
+        else
+        {
+            Node tail=head;
+            while(tail!=null)
+            {
+                if((tail.data)>maximum)
+               maximum=tail.data;
+                tail=tail.next;
+            }
+        }
+        System.out.println("The maximum element is : "+ maximum);
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int d = sc.nextInt();
+        Main m = new  Main();
+        while(d!=-1)
+        {
+            m.insert(d);
+            d=sc.nextInt();
+        }
+        m.max();
+    }
+}                                     I/P= 6 52 -1   O/P = The maximum element is : 52
+
+5. PROGRAM TO PRINT THE MINIIMUM ELEMENT IN THE LINKED LIST :-
+import java.util.*;
+class Node
+{
+    int data;
+    Node next;
+    Node(int d)
+    {
+        this.data=d;
+        this.next=null;
+    }
+}
+class Main {
+    Node head,tail;
+    void insert(int d)
+    {
+        Node n = new Node(d);
+        if(head==null)
+        {
+            head=n;
+            tail=n;
+        }
+        else
+        {
+            tail.next=n;
+            tail=n;
+        }
+    }
+    void min()
+    {
+        int minimum=Integer.MAX_VALUE;
+        if(head==null)
+        {
+            System.out.print("LinkedList is Empty");
+            return;
+        }
+        else
+        {
+            Node tail=head;
+            while(tail!=null)
+            {
+                if((tail.data)<minimum)
+               minimum=tail.data;
+                tail=tail.next;
+            }
+        }
+        System.out.println("The miniimum element is : "+ minimum);
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int d = sc.nextInt();
+        Main m = new  Main();
+        while(d!=-1)
+        {
+            m.insert(d);
+            d=sc.nextInt();
+        }
+        m.min();
+    }
+}                                    I/P= 6 52 -1   O/P = The maximum element is : 6
+
+6. PROGRAM TO PRINT WHETHER THE ELEMENT IS PRESENT OR NOT IN THE LINKED LIST :-
+import java.util.*;
+class Node
+{
+    int data;
+    Node next;
+    Node(int d)
+    {
+        this.data=d;
+        this.next=null;
+    }
+}
+class Main {
+    Node head,tail;
+    void insert(int d)
+    {
+        Node n = new Node(d);
+        if(head==null)
+        {
+            head=n;
+            tail=n;
+        }
+        else
+        {
+            tail.next=n;
+            tail=n;
+        }
+    }
+    void search(int s)
+    {
+        if(head==null)
+        {
+            System.out.print("LinkedList is Empty");
+            return;
+        }
+        else
+        {
+            Node tail=head;
+            while(tail!=null)
+            {
+                if((tail.data)==s)
+                {
+                    System.out.print("Element Found");
+                    return;
+                }
+                tail=tail.next;
+            }
+            System.out.print("Element Not Found");
+        }
+    }
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int d = sc.nextInt();
+        Main m = new Main();
+        while(d!=-1)
+        {
+            m.insert(d);
+            d=sc.nextInt();
+        }
+        int s = sc.nextInt();
+        m.search(s);
+    }
+}                                    I/P= 6 52 -1   O/P = Element Found
+
+7.PROGRAM IN DOUBLY LINKED LIST :-
+import java.util.*;
+class Node 
+{
+    int data;
+    Node next;
+    Node prev;
+    Node(int d)
+    {
+        this.data=d;
+        this.next=null;
+        this.prev=null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int d)
+    {
+        Node n = new Node(d);
+        if(head==null)
+        {
+            head = n;
+            tail = n;
+        }
+        else{
+            tail.next=n;
+            n.prev=tail;
+            tail=n;
+        }
+    }
+    void display()
+    {
+        if(head==null)
+        {
+            System.out.print("Linked List is Empty");
+            return;
+        }
+        else{
+            tail=head;
+            while(tail!=null)
+            {
+                System.out.print(tail.data+ " ");
+                tail=tail.next;
+            }
+        }
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int d = sc.nextInt();
+        Main m = new Main ();
+        while(d!=-1)
+        {
+            m.insert(d);
+            d=sc.nextInt();
+        }
+        m.display();
+    }
+}                                    I/P= 11 12 13 14 15 -1   O/P =  11 12 13 14 15 
+
+8. PROGRAM TO REVERSE THE DOUBLY LINKED LIST :-
+import java.util.*;
+class Node 
+{
+    int data;
+    Node next;
+    Node prev;
+    Node(int d)
+    {
+        this.data=d;
+        this.next=null;
+        this.prev=null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int d)
+    {
+        Node n = new Node(d);
+        if(head==null)
+        {
+            head = n;
+            tail = n;
+        }
+        else{
+            tail.next=n;
+            n.prev=tail;
+            tail=n;
+        }
+    }
+    void display()
+    {
+        if(head==null)
+        {
+            System.out.print("Linked List is Empty");
+            return;
+        }
+        else{
+            Node temp=tail;
+            while(temp!=null)
+            {
+                System.out.print(temp.data+" ");
+                temp=temp.prev;
+            }
+        }
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int d = sc.nextInt();
+        Main m = new Main ();
+        while(d!=-1)
+        {
+            m.insert(d);
+            d=sc.nextInt();
+        }
+        m.display();
+    }
+}                                    I/P= 10 20 30 -1   O/P =  30 20 10 
+
+9. PROGRAM TO PRINT THE ELEMENTS IN REVERSE ORDER BY GETTING IP ACCORDING TO THE USER OP (WITHOUT -1):-
+import java.util.*;
+class Node 
+{
+    int data;
+    Node next;
+    Node prev;
+    Node(int d)
+    {
+        this.data=d;
+        this.next=null;
+        this.prev=null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int d)
+    {
+        Node n = new Node(d);
+        if(head==null)
+        {
+            head = n;
+            tail = n;
+        }
+        else{
+            tail.next=n;
+            n.prev=tail;
+            tail=n;
+        }
+    }
+    void display()
+    {
+        if(head==null)
+        {
+            System.out.print("Linked List is Empty");
+            return;
+        }
+        else{
+            Node temp=tail;
+            while(temp!=null)
+            {
+                System.out.print(temp.data+" ");
+                temp=temp.prev;
+            }
+        }
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        Main m = new Main ();
+        for(int i=0;i<n;i++)
+        {
+            int d=sc.nextInt();
+            m.insert(d);
+        }
+        m.display();
+    }
+}                                    I/P= 5 
+                                          10 20 30 40 50                    O/P = 50 40 30 20 10
+
+10. PROGRAM TO PRINT THE REPEATED ELEMENTS OCCURENCE :-
+import java.util.*;
+class Node 
+{
+    int data;
+    Node next;
+    Node prev;
+    Node(int d)
+    {
+        this.data=d;
+        this.next=null;
+        this.prev=null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int d)
+    {
+        Node n = new Node(d);
+        if(head==null)
+        {
+            head = n;
+            tail = n;
+        }
+        else{
+            tail.next=n;
+            n.prev=tail;
+            tail=n;
+        }
+    }
+    void search(int s)
+    {
+        int count = 0;
+        if(head==null)
+        {
+            System.out.print("Linked List is Empty");
+            return;
+        }
+        else{
+            tail=head;
+            while(tail!=null)
+            {
+                if(tail.data==s)
+                count++;
+                tail=tail.next;
+            }
+        }
+        System.out.print("The occurence time is : "+count);
+        
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        Main m = new Main ();
+        for(int i=0;i<n;i++)
+        {
+            int d=sc.nextInt();
+            m.insert(d);
+        }
+       int s=sc.nextInt();
+       m.search(s);
+    }
+}                                    I/P= 5 
+                                          10 10 20 30 40
+                                          10                      O/P = The occurence time is : 2 
+
+11. CIRCULAR LINKEDLIST:-
+import java.util.*;
+class Node 
+{
+    int data;
+    Node next;
+    Node prev;
+    Node(int d)
+    {
+        this.data=d;
+        this.next=null;
+        this.prev=null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int d)
+    {
+        Node n = new Node(d);
+        if(head==null)
+        {
+            head = n;
+            tail = n;
+            tail.next=head;
+        }
+        else
+        {
+            tail.next=n;
+            tail=n;
+            tail.next=head;
+        }
+    }
+    void display()
+    {
+        if(head==null)
+        {
+            System.out.print("Linked List is Empty");
+            return;
+        }
+        else{
+           tail=head;
+           do{
+               System.out.print(tail.data+" ");
+               tail=tail.next;
+           }
+            while(tail!=head);
+        }
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int d = sc.nextInt();
+        Main m = new Main ();
+        while(d!=-1)
+        {
+            m.insert(d);
+            d=sc.nextInt();
+        }
+        m.display();
+    }
+}                                     I/P= 11 22 33 -1   O/P = 11 22 33
+
 
