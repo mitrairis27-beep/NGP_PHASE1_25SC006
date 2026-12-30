@@ -87,9 +87,7 @@ class Main {
         default:
         System.out.println("Invalid Choice");
       }
-      
     }
-    
   }
 }
 
@@ -264,3 +262,183 @@ class Main
     }
 }
 
+4. BASIC IMPLEMENTATION OF ENQUEUE , DEQUEUE USING QUEUE :-
+import java.util.*;
+class Queue {
+	int rear,front;
+	int arr[];
+	int n;
+	Queue(int size)
+	{
+		this.n=size;
+		arr=new int[size];
+		this.rear=-1;
+		this.front=0;
+	}
+	void enqueue(int d)
+	{
+		if(rear==n-1)
+		{
+			System.out.println("Queue is Full");
+			return;
+		}
+		arr[++rear]=d;
+		System.out.println(arr[rear]+" ");
+	}
+	void dequeue()
+	{
+		if(front>rear)
+		{
+		  System.out.print("Queue is Empty");
+		  return;
+		}
+		System.out.println(arr[front++]+" ");
+	}
+	void display()
+	{
+	  if(front>rear)
+		{
+		  System.out.println("Queue is Empty");
+		  return;
+		}
+		for(int i=front;i<=rear;i++){
+		System.out.print(arr[i]+" ");}
+		System.out.println();
+		
+	}
+	
+}
+class Main {
+	public static void main (String[] args) {
+		Scanner sc = new Scanner(System.in);
+		System.out.println("Enter the size of the queue : ");
+		int n = sc.nextInt();
+		Queue q = new Queue(n);
+		while(true)
+		{
+			System.out.println("1.Enqueue");
+			System.out.println("2.Dequeue");
+			System.out.println("3.Display");
+			System.out.println("4.Exit");
+			System.out.println("Enter the choice = ");
+			int choice = sc.nextInt();
+			switch(choice)
+			{
+			case 1:
+			  System.out.print("Enter an element: ");
+				int d = sc.nextInt();
+				q.enqueue(d);
+				break;
+			case 2:
+				q.dequeue();
+				break;
+			case 3:
+				q.display();
+				break;
+			default:
+			return;
+			}
+		}
+	}
+}
+
+5. BASIC IMPLEMENTATION OF ENQUEUE , DEQUEUE USING LINKEDLIST:-
+import java.util.*;
+class Node
+{
+    int data;
+    Node next;
+    Node(int d)
+    {
+        data=d;
+        next=null;
+    }
+}
+class Queue
+{
+    Node front,rear;
+    Queue()
+    {
+        front=null;
+        rear=null;
+    }
+    void enqueue(int d)
+    {
+        Node n=new Node(d);
+        if(front==null)
+        {
+            front=n;
+            rear=n;
+        }
+        else
+        {
+            rear.next=n;
+            rear=n;
+        }
+        System.out.println(n.data+" inserted");
+    }
+    void dequeue()
+    {
+        if(front==null)
+        {
+            System.out.println("Queue is Empty");
+            return;
+        }
+        System.out.println(front.data+" deleted");
+        front=front.next;
+        if(front==null)
+        {
+            rear=null;
+        }
+    }
+    void display()
+    {
+        if(front==null)
+        {
+            System.out.println("Queue is Empty");
+            return;
+        }
+        Node temp=front;
+        while(temp!=null)
+        {
+            System.out.print(temp.data+" ");
+            temp=temp.next;
+        }
+        System.out.println();
+    }
+}
+class Main
+{
+    public static void main(String[] args)
+    {
+        Scanner sc=new Scanner(System.in);
+        Queue q=new Queue();
+        while(true)
+        {
+            System.out.println("1.Enqueue");
+            System.out.println("2.Dequeue");
+            System.out.println("3.Display");
+            System.out.println("4.Exit");
+            System.out.print("Enter the choice: ");
+            int choice=sc.nextInt();
+            switch(choice)
+            {
+                case 1:
+                    System.out.print("Enter an element: ");
+                    int d=sc.nextInt();
+                    q.enqueue(d);
+                    break;
+                case 2:
+                    q.dequeue();
+                    break;
+                case 3:
+                    q.display();
+                    break;
+                case 4:
+                    return;
+                default:
+                    System.out.println("Invalid Choice");
+            }
+        }
+    }
+}
