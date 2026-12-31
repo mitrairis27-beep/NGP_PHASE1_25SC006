@@ -280,7 +280,7 @@ class Main{
     }
 }
 
-5. 
+5. COMBINING 2 STACKS INTO QUEUE :-
 import java.util.*;
 class Queue
 {
@@ -359,10 +359,7 @@ class Main
                             return;
                         default:
                         System.out.println("Invalid choice");
-              }
-              
-              
-            
+              }       
         }
     }
 }
